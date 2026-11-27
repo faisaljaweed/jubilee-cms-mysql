@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="https://jubileegeneral.com.pk/corporate/uploads/images/logo/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="https://jubileegeneral.com.pk/corporate/uploads/images/logo/favicon.ico" type="image/x-icon" />
+    <title>Jubilee Insurance Company</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel='stylesheet' id='wpo_min-header-0-css' href='https://jubileegeneral.com.pk/corporate/assets/style/style.css' type='text/css' media='all' />
+    <script type="text/javascript" src="https://jubileegeneral.com.pk/corporate/assets/js/wpo-minify-header-7b4f0e41.min.js" id="wpo_min-header-0-js"></script>
+    <script type="text/javascript" src="https://jubileegeneral.com.pk/corporate/assets/js/navigation.js" id="wpo_min-header-0-js"></script>
+    <script>
+        function openCity(evt, cityName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tablinks");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(cityName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+        jQuery('.menu-item').each(function() {
+            var text = jQuery(this).children().text();
+            var class_name = text.replace(/\s+/g, '-');
+            jQuery(this).addClass(class_name);
+        });
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery(".navbutton").click(function() {
+                jQuery(".responsive-topnav").toggle("test");
+            });
+        });
+        jQuery(document).ready(function() {
+            jQuery(".navbutton").click(function() {
+                jQuery(".responsive-cont-menu, .navbutton").toggleClass("show-div");
+            });
+        });
+        jQuery('ul.language-switcher li a')
+            .click(function(e) {
+                e.preventDefault();
+                window.location.href = jQuery(this).attr('href') + document.location.hash;
+            })
+    </script>
+    <script>
+        function selectedAttribute(attribute, attrDiv) {
+            jQuery("." + attrDiv).html(
+                attribute.options[attribute.selectedIndex].text
+            );
+        }
+    </script>
+    <script>
+        function openCity(evt, cityName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tablinks");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(
+                    " active",
+                    ""
+                );
+            }
+            document.getElementById(cityName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+        jQuery(".menu-item").each(function() {
+            var text = jQuery(this).children().text();
+            var class_name = text.replace(/\s+/g, "-");
+            jQuery(this).addClass(class_name);
+        });
+    </script>
+    <script>
+        jQuery(document).ready(function() {
+            jQuery(".navbutton").click(function() {
+                jQuery(".responsive-topnav").toggle("test");
+            });
+        });
+        jQuery(document).ready(function() {
+            jQuery(".navbutton").click(function() {
+                jQuery(".responsive-cont-menu, .navbutton").toggleClass(
+                    "show-div"
+                );
+            });
+        });
+        jQuery("ul.language-switcher li a").click(function(e) {
+            e.preventDefault();
+            window.location.href =
+                jQuery(this).attr("href") + document.location.hash;
+        });
+    </script>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                    pageLanguage: 'en',
+                    includedLanguages: 'en,ur',
+                    autoDisplay: false
+                },
+                'google_translate_element'
+            );
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+        (function() {
+            if (typeof crypto === "undefined") {
+                window.crypto = {};
+            }
+
+            if (!crypto.randomUUID) {
+                crypto.randomUUID = function() {
+                    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+                        var r = Math.random() * 16 | 0;
+                        var v = c === 'x' ? r : (r & 0x3 | 0x8);
+                        return v.toString(16);
+                    });
+                };
+            }
+        })();
+
+        jQuery(document).ready(function() {
+
+            function setLanguage(lang) {
+                var interval = setInterval(function() {
+                    var select = document.querySelector(".goog-te-combo");
+                    if (select) {
+                        select.value = lang;
+                        select.dispatchEvent(new Event("change"));
+                        clearInterval(interval);
+                    }
+                }, 300);
+            }
+
+            jQuery(".language-switcher li a").on("click", function(e) {
+                e.preventDefault();
+                var lang = jQuery(this).data("lang");
+
+                if (lang === "ur") {
+                    setLanguage("ur");
+                }
+
+                if (lang === "en") {
+                    setLanguage("en");
+                }
+            });
+
+        });
+    </script>
+</head>
+
+<body class="page-template-default page page-id-601 wp-custom-logo th-right-sidebar">
+    <div id="page" class="site hitmag-wrapper">
+        <header id="masthead" class="site-header" role="banner">
+            <div class="hm-topnavbutton">
+                <div class="hm-nwrap">
+                    <a href="#" class="navbutton" id="top-nav-button">Top Menu</a>
+                </div>
+            </div>
+            <div class="responsive-topnav"></div>
+            <div class="hm-top-bar">
+                <div class="hm-container">
+                    <div class="hm-date">December 23, 2025</div>
+                    <div id="top-navigation" class="top-navigation">
+                        <div class="menu-top-bar-menu-container">
+                            <ul id="top-menu" class="menu">
+                                <li id="menu-item-1954"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1954"><a
+                                        href="https://jubileegeneral.com.pk/">Home</a></li>
+                                <li id="menu-item-1955"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1955"><a
+                                        href="https://jubileegeneral.com.pk/general/">Business Insurance</a></li>
+                                <li id="menu-item-1956"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1956"><a
+                                        href="https://jubileegeneral.com.pk/takaful/">Business Takaful</a></li>
+                                <li id="menu-item-1957"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1957"><a
+                                        href="https://jubileegeneral.com.pk/getinsurance/">Individual Insurance</a></li>
+                                <li id="menu-item-1958"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1958"><a
+                                        href="https://jubileegeneral.com.pk/gettakaful/">Individual Takaful</a></li>
+                                <li id="menu-item-264"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-264"><a
+                                        href="https://jubileegeneral.com/">Motor Online Renewals</a></li>
+                                <li id="menu-item-265"
+                                    class="menu-item menu-item-type-custom menu-item-object-custom menu-item-265"><a
+                                        href="https://jubileegeneral.com/">Motor Claims ONLINE</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <ul class="language-switcher">
+                        <li><a href="#" data-lang="en">EN</a></li>
+                        <li><a href="#" data-lang="ur">اردو</a></li>
+                    </ul>
+                    <div id="google_translate_element" style="display:none;"></div>
+                    <div class="hm-social-menu">
+                    </div> <a class="pdf-header-link"
+                        style="position:absolute; right:36px; z-index:99; top:0px;"
+                        href="https://jubileegeneral.com.pk/corporate/uploads/pdf/Insurance-02-converted.pdf">
+                    </a>
+
+                </div>
+            </div>
+            <div class="header-main-area">
+                <div class="hm-container">
+                    <div class="site-branding">
+                        <div class="site-branding-content">
+                            <div class="hm-logo">
+                                <a href="#" class="custom-logo-link" rel="home"><img width="154" height="90"
+                                        src="https://jubileegeneral.com.pk/corporate/uploads/images/logo-Insurance-white.png" class="custom-logo" alt="Jubilee Insurance"
+                                        decoding="async" /></a>
+                            </div><!-- .hm-logo -->
+                            <div class="hm-site-title">
+                                <p class="site-title"><a href="#" rel="home">Jubilee Insurance</a></p>
+                                <p class="site-description">Jubilee Insurance</p>
+                            </div><!-- .hm-site-title -->
+                        </div><!-- .site-branding-content -->
+                    </div><!-- .site-branding -->
+                    <div class="hm-nav-container">
+                        <nav id="site-navigation" class="main-navigation" role="navigation">
+                            <div class="hm-container">
+                                <div class="menu-main-menu-container">
+                                    <ul id="primary-menu" class="menu">
+                                        <li id="menu-item-48"
+                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-48 Products-For-Businesses">
+                                            <a href="https://jubileegeneral.com.pk/general/products-for-businesses">Products For Businesses</a>
+                                        </li>
+                                        <li id="menu-item-271"
+                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271 Products-For-Individuals">
+                                            <a href="https://jubileegeneral.com.pk/general/products-for-individuals">Products For Individuals</a>
+                                        </li>
+                                        <li id="menu-item-45"
+                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-45 E-verify">
+                                            <a href="https://jubileegeneral.com.pk/e-verification/">E-verify</a>
+                                        </li>
+                                        <li id="menu-item-44"
+                                            class="menu-item menu-item-type-post_type menu-item-object-page menu-item-44 Downloads">
+                                            <a href="https://jubileegeneral.com.pk/general/downloads">Downloads</a>
+                                        </li>
+                                        <li id="menu-item-877"
+                                            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-877">
+                                            <a href="#">Buy Online</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!-- <div class="hm-search-button-icon"></div> -->
+                                <div class="hm-search-box-container">
+                                    <div class="hm-search-box">
+                                        <form role="search" method="get" class="search-form" action="#">
+                                            <label>
+                                                <span class="screen-reader-text">Search for:</span>
+                                                <input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+                                            </label>
+                                            <input type="submit" class="search-submit" value="Search" />
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                        <div class="hm-nwrap">
+                            <a href="#" class="navbutton" id="main-nav-button">Main Menu</a>
+                        </div>
+                        <div class="responsive-cont-menu">
+                            <div class="responsive-mainnav">
+                            </div>
+                            <div class="responsive-topnav"></div>
+                        </div>
+                    </div>
+                </div><!-- .hm-container -->
+            </div><!-- .header-main-area -->
+            <!-- .hm-nav-container -->
+            <div class="fix-menu-banner">
+                <ul>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">
+                                For Individuals</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">
+                                For Businesses</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">
+                                E-verify</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">Downloads</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">Motor Online Renewals</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="main-img-hover">
+                        </div>
+                        <div class="main-info-hover" style="display:none;">
+                            <a href="#">Motor Claims ONLINE</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </header><main id="main" class="site-main" role="main">
+
+	<style>
+		.main-body {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.block-wrapper {
+			margin-top: 100px !important;
+			text-align: center;
+			padding: 50px 25px;
+			border-radius: 20px;
+			animation: fadeIn 0.8s ease-in-out;
+		}
+
+		.title404 {
+			font-size: 100px;
+			font-weight: 900;
+			color: #bf1940;
+			margin: 0 0 20px;
+			line-height: 1;
+			animation: bounce 1.2s infinite;
+		}
+
+		.msg {
+			font-size: 22px;
+			color: #333;
+			margin-bottom: 10px;
+			font-weight: 500;
+		}
+
+		.sub-msg {
+			font-size: 15px;
+			color: #666;
+			margin-bottom: 25px;
+		}
+
+		.btn404 {
+			display: inline-block;
+			background: #bf1940;
+			color: #fff;
+			text-decoration: none;
+			padding: 12px 25px;
+			border-radius: 8px;
+			font-size: 16px;
+			font-weight: 500;
+			text-align: center;
+			cursor: pointer;
+			transition: all 0.3s ease;
+			border: none;
+			outline: none;
+		}
+
+		.btn404:hover,
+		.btn404:focus {
+			background: #9e1634;
+			transform: scale(1.05);
+			text-decoration: none;
+			color: #fff;
+			outline: none;
+		}
+
+		.btn404:active {
+			background: #7a0f26;
+			transform: scale(0.98);
+		}
+
+		@media(max-width:480px) {
+			.block-wrapper {
+				padding: 35px 15px;
+			}
+
+			.title404 {
+				font-size: 70px;
+			}
+
+			.msg {
+				font-size: 18px;
+			}
+
+			.sub-msg {
+				font-size: 13px;
+			}
+
+			.btn404 {
+				font-size: 15px;
+				padding: 10px 20px;
+			}
+		}
+
+		/* Animations */
+		@keyframes bounce {
+
+			0%,
+			100% {
+				transform: translateY(0);
+			}
+
+			50% {
+				transform: translateY(-10px);
+			}
+		}
+
+		@keyframes fadeIn {
+			from {
+				opacity: 0;
+				transform: translateY(20px);
+			}
+
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+	</style>
+	</head>
+
+	<body>
+		<div class="main-body">
+			<div class="block-wrapper">
+				<div class="title404">404</div>
+				<div class="msg">Oops! Page Not Found</div>
+				<div class="sub-msg">The page you are looking for does not exist.</div>
+				<a href="https://jubileegeneral.com.pk/" class="btn404">Go Home</a>
+			</div>
+		</div>
+
+
+</main><div class="call-now">
+    <div class="footer-cont">
+        <ul>
+            <li>
+                <div class="call-now-section">
+                    <h3>Call now : <span>for free consultation</span>
+                    </h3>
+                    <a href="tel:111-654-111">111-654-111, 32416022-26</a>
+                </div>
+            </li>
+            <li>
+                <div class="call-now-section mail-now-section">
+                    <h3>Mail us now <span>for free consultation</span></h3>
+                    <a href="mailto:info@jubileegeneral.com.pk">: info@jubileegeneral.com.pk</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+<div class="call-now">
+    <div class="footer-cont">
+        <ul>
+            <li>
+                <div class="call-now-section sms">
+                    <h3>Text : <span>for free consultation</span>
+                    </h3>
+                    <a href="sms:82665">82665</a>
+                </div>
+            </li>
+            <li>
+                <div class="call-now-section sms" style="display: flex;justify-content: start;align-items: center;">
+                    <h3 style="padding-top: inherit;">Social Media: <span></span> </h3>
+                    <div style="padding-top: 9px;">
+                        <a href="https://instagram.com/jubileegeneralinsurance?igshid=NzZlODBkYWE4Ng==" class="text-decoration-none"><svg id="instagram" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                                <rect id="instagram-2" data-name="instagram" width="20" height="20" fill="none"></rect>
+                                <path id="instagram-3" data-name="instagram" d="M15.129,10A5.127,5.127,0,1,1,10,4.872,5.119,5.119,0,0,1,15.129,10Zm-1.794,0A3.333,3.333,0,1,0,10,13.334,3.337,3.337,0,0,0,13.335,10Zm3.2-5.337a1.2,1.2,0,1,1-1.2-1.2A1.193,1.193,0,0,1,16.534,4.663Zm3.4,9.461a5.958,5.958,0,0,1-1.615,4.191,5.917,5.917,0,0,1-4.19,1.616c-1.651.094-6.6.094-8.25,0a5.963,5.963,0,0,1-4.19-1.616A5.92,5.92,0,0,1,.07,14.124c-.094-1.651-.094-6.6,0-8.252A5.939,5.939,0,0,1,1.685,1.681,5.947,5.947,0,0,1,5.875.07c1.651-.094,6.6-.094,8.25,0a5.956,5.956,0,0,1,4.19,1.616A5.92,5.92,0,0,1,19.93,5.876C20.023,7.528,20.023,12.472,19.93,14.124ZM18.2,10c0-1.455.12-4.579-.4-5.9a3.375,3.375,0,0,0-1.9-1.9c-1.312-.518-4.439-.4-5.894-.4s-4.578-.12-5.894.4a3.375,3.375,0,0,0-1.9,1.9c-.518,1.312-.4,4.44-.4,5.9s-.12,4.579.4,5.9a3.375,3.375,0,0,0,1.9,1.9c1.312.518,4.439.4,5.894.4s4.578.12,5.894-.4a3.375,3.375,0,0,0,1.9-1.9c.522-1.312.4-4.44.4-5.9Z" fill="#fff"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/JubileeGeneral" class="text-decoration-none"><svg id="facebook" class="ms-3" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                                <rect id="facebook-2" data-name="facebook" width="20" height="20" fill="none"></rect>
+                                <path id="Vector" d="M7.475,11.113v8.643H3.351V11.113H0V7.537H3.351V4.812C3.351,1.712,5.322,0,8.336,0A21.615,21.615,0,0,1,11.29.242V3.286H9.626c-1.64,0-2.151.953-2.151,1.932v2.32h3.661l-.585,3.575Z" transform="translate(3.951 0)" fill="#fff"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/@JubileeGeneralInsurance/featured" class="text-decoration-none"><svg id="youtube" class="ms-3" xmlns="http://www.w3.org/2000/svg" width="20" height="17" viewBox="0 0 20 17">
+                                <rect id="youtube-2" data-name="youtube" width="20" height="17" fill="none"></rect>
+                                <path id="Vector" d="M19.126,2.158a25.949,25.949,0,0,1,.408,4.751,25.949,25.949,0,0,1-.408,4.751A2.423,2.423,0,0,1,17.4,13.377c-1.523.412-7.632.412-7.632.412s-6.109,0-7.632-.412A2.423,2.423,0,0,1,.408,11.659,25.949,25.949,0,0,1,0,6.908,25.949,25.949,0,0,1,.408,2.158,2.46,2.46,0,0,1,2.135.412C3.659,0,9.767,0,9.767,0S15.876,0,17.4.412a2.459,2.459,0,0,1,1.727,1.745ZM7.769,9.824l5.106-2.916L7.769,3.993V9.824Z" transform="translate(0 1.724)" fill="#fff"></path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/jubileegeneralinsurance/" class="text-decoration-none"><svg class="ms-3" xmlns="http://www.w3.org/2000/svg" width="16" height="20" viewBox="0 0 16 20">
+                                <g id="logo--linkedin" transform="translate(-4 -4)">
+                                    <path id="Path_106470" data-name="Path 106470" d="M18.8,4H5.2A1.182,1.182,0,0,0,4,5.131V18.769A1.182,1.182,0,0,0,5.2,19.9H18.8A1.182,1.182,0,0,0,20,18.769V5.131A1.182,1.182,0,0,0,18.8,4ZM8.733,17.572H6.4V9.987H8.733ZM7.6,8.923a1.407,1.407,0,0,1-1.4-1.4,1.366,1.366,0,0,1,1.4-1.4,1.4,1.4,0,1,1,0,2.794Zm10.067,8.582H15.333V13.779c0-.865,0-2.062-1.267-2.062s-1.4,1-1.4,1.929v3.792H10.333V9.987h2.2v1H12.6a2.6,2.6,0,0,1,2.267-1.264c2.4,0,2.867,1.6,2.867,3.659v4.125Z" transform="translate(0 2)" fill="#fff"></path>
+                                    <rect id="_x3C_Transparent_Rectangle_x3E_" width="16" height="20" transform="translate(4 4)" fill="none"></rect>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                    <!-- <a href="mailto:info@jubileegeneral.com.pk">: info@jubileegeneral.com.pk</a> -->
+                </div>
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+<a class="blantershow-chat text-decoration-none manrope_regular text-black" href="https://wa.me/9221111654111" target="_blank" title="Show Chat" style="text-decoration: none; color: black;"><svg width="20" viewBox="0 0 24 24">
+        <defs></defs>
+        <path fill="#eceff1" d="M20.5 3.4A12.1 12.1 0 0012 0 12 12 0 001.7 17.8L0 24l6.3-1.7c2.8 1.5 5 1.4 5.8 1.5a12 12 0 008.4-20.3z"></path>
+        <path fill="#4caf50" d="M12 21.8c-3.1 0-5.2-1.6-5.4-1.6l-3.7 1 1-3.7-.3-.4A9.9 9.9 0 012.1 12a10 10 0 0117-7 9.9 9.9 0 01-7 16.9z"></path>
+        <path fill="#fafafa" d="M17.5 14.3c-.3 0-1.8-.8-2-.9-.7-.2-.5 0-1.7 1.3-.1.2-.3.2-.6.1s-1.3-.5-2.4-1.5a9 9 0 01-1.7-2c-.3-.6.4-.6 1-1.7l-.1-.5-1-2.2c-.2-.6-.4-.5-.6-.5-.6 0-1 0-1.4.3-1.6 1.8-1.2 3.6.2 5.6 2.7 3.5 4.2 4.2 6.8 5 .7.3 1.4.3 1.9.2.6 0 1.7-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"></path>
+    </svg> Chat with Us
+</a>
+<footer id="colophon" class="site-footer" role="contentinfo">
+    <div class="hm-container">
+        <div class="footer-widget-area">
+            <div class="footer-cont">
+                <div class="footer-sidebar" role="complementary">
+                    <aside id="custom_html-2" class="widget_text widget widget_custom_html">
+                        <h4 class="footer-widget-title">Resources</h4>
+                        <div class="textwidget custom-html-widget">
+                            <div class="footerlinks">
+                                <ul>
+                                    <!-- <li><a href="https://jubileegeneral.com.pk/general/blog"> Our Blog</a></li> -->
+                                    <li><a href="https://jubileegeneral.com.pk/general/csr">CSR</a></li>
+                                    <!-- <li><a href="https://jubileegeneral.com.pk/general/forward-magazine">Forward Magazine</a></li> -->
+                                    <li><a href="https://jubileegeneral.com.pk/general/media-centre">Media Centre</a></li>
+                                    <li><a href="https://jubileegeneral.com.pk/general/sitemap">Site Map</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </aside>
+                    <aside id="custom_html-3" class="widget_text widget widget_custom_html">
+                        <h4 class="footer-widget-title">Connect</h4>
+                        <div class="textwidget custom-html-widget">
+                            <div class="footerlinks">
+                                <ul>
+                                    <!-- <li><a href="#">Suggestions</a> </li> -->
+                                    <li><a href="https://jubileegeneral.com.pk/general/complaints-queries">Complaints/Queries</a> </li>
+                                    <li><a href="https://jubileegeneral.com.pk/general/contact-us">Contact Us</a></li>
+                                    <li><a href="https://jubileegeneral.com.pk/general/branch-network">Branch Network</a></li>
+                                    <li><a href="https://fio.gov.pk/">Federal Insurance Ombudsman</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </aside>
+                    <aside id="custom_html-4" class="widget_text widget widget_custom_html">
+                        <h4 class="footer-widget-title">Join Us</h4>
+                        <div class="textwidget custom-html-widget">
+                            <div class="footerlinks">
+                                <ul>
+                                    <li><a href="https://jubileegeneral.com.pk/general/career">Careers</a></li>
+                                    <li><a href="https://jubileegeneral.com.pk/general/disclaimer">Disclaimer</a></li>
+                                    <li><a href="https://jubileegeneral.com.pk/general/privacy-policy">Privacy Policy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </aside>
+                </div><!-- .footer-sidebar -->
+                <!--<div class="footer-sidebar" role="complementary">
+									</div>--><!-- .footer-sidebar -->
+                <div class="footer-sidebar-last" role="complementary">
+                    <aside id="custom_html-5" class="widget_text widget widget_custom_html">
+                        <h4 class="footer-widget-title">Newsletter</h4>
+                        <div class="textwidget custom-html-widget">
+                            <p>
+                                Subscribe our E-Newsletter
+                            </p>
+                        </div>
+                    </aside>
+                    <aside id="newsletterwidgetminimal-2" class="widget widget_newsletterwidgetminimal">
+                        <div class="tnp tnp-widget-minimal">
+                            <form class="tnp-form" action="#" method="post"><input type="hidden" name="nr"
+                                    value="widget-minimal" /><input class="tnp-email" type="email" required
+                                    name="ne" value="" placeholder="Email"><input class="tnp-submit"
+                                    type="submit" value="Subscribe"></form>
+                        </div>
+                    </aside>
+                    <aside id="custom_html-6" class="widget_text widget widget_custom_html">
+                        <div class="textwidget custom-html-widget">
+                            <div class="socail-icons">
+                                <ul>
+                                    <li class="fb"><a href="#" target="_blank" rel="noopener"></a></li>
+                                    <li class="tw"><a href="#" target="_blank" rel="noopener"></a></li>
+                                    <li class="in"><a href="#" target="_blank" rel="noopener"></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </aside>
+                </div><!-- .footer-sidebar -->
+            </div><!-- .footer-widget-area -->
+        </div>
+    </div><!-- .hm-container -->
+    <div class="site-info">
+        <div class="hm-container">
+            <div class="site-info-owner">
+                <div class="footer-logo">
+                    <a href="#" class="custom-logo-link" rel="home"><img width="154" height="90"
+                            src="https://jubileegeneral.com.pk/corporate/uploads/images/logo-Insurance-white.png" class="custom-logo" alt="Jubilee Takaful"
+                            decoding="async" /></a>
+                </div>
+                <div class="footer-copyright">
+                    <p>Powered by Jubilee ICT</p>
+                </div>
+            </div>
+        </div><!-- .hm-container -->
+    </div><!-- .site-info -->
+</footer><!-- #colophon -->
+</div><!-- #page -->
+<!-- Image Script -->
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var e = "undefined" != typeof MutationObserver;
+        if (WPO_LazyLoad.update(), e) {
+            var t = new MutationObserver(function(e) {
+                    e.forEach(function(e) {
+                        WPO_LazyLoad.update(e.addedNodes)
+                    })
+                }),
+                n = {
+                    childList: !0,
+                    subtree: !0
+                },
+                a = document.getElementsByTagName("body")[0];
+            t.observe(a, n)
+        } else window.addEventListener("load", function() {
+            WPO_LazyLoad.deferred_call("update", WPO_LazyLoad.update)
+        }), window.addEventListener("scroll", function() {
+            WPO_LazyLoad.deferred_call("update", WPO_LazyLoad.update)
+        }), window.addEventListener("resize", function() {
+            WPO_LazyLoad.deferred_call("update", WPO_LazyLoad.update)
+        }), document.getElementsByTagName("body")[0].addEventListener("post-load", function() {
+            WPO_LazyLoad.deferred_call("update", WPO_LazyLoad.update)
+        })
+    });
+    var WPO_Intersection_Observer = function(e, t) {
+            function n(e) {
+                d.push(e)
+            }
+
+            function a(e) {
+                var t;
+                for (t in d)
+                    if (d.hasOwnProperty(t) && e == d[t]) return void delete d[t]
+            }
+
+            function r() {
+                var t;
+                for (t in d) d.hasOwnProperty(t) && o(d[t]) && (e(d[t]), a(d[t]))
+            }
+
+            function o(e) {
+                var n = e.getBoundingClientRect(),
+                    a = window.innerHeight || document.documentElement.clientHeight || document.body.clientHeight;
+                return n.top - t.offset < a && n.bottom + t.offset > 0
+            }
+            var d = [];
+            return t = t || {
+                offset: 100
+            }, window.addEventListener("load", function() {
+                WPO_LazyLoad.deferred_call("check", r)
+            }), window.addEventListener("scroll", function() {
+                WPO_LazyLoad.deferred_call("check", r)
+            }), window.addEventListener("resize", function() {
+                WPO_LazyLoad.deferred_call("check", r)
+            }), {
+                observe: n,
+                unobserve: a
+            }
+        },
+        WPO_LazyLoad = function() {
+            function e(e) {
+                if (!u(e, g.loaded_class)) {
+                    i(e, g.loaded_class), f.unobserve(e), l(e, g.observe_class);
+                    var n, a = e.tagName;
+                    if ("picture" == a.toLowerCase())
+                        for (n in e.childNodes) e.childNodes.hasOwnProperty(n) && t(e.childNodes[n]);
+                    else t(e)
+                }
+            }
+
+            function t(e) {
+                if ("undefined" != typeof e.getAttribute) {
+                    var t = e.getAttribute("data-src"),
+                        a = e.getAttribute("data-srcset"),
+                        r = e.getAttribute("data-background"),
+                        o = e.getAttribute("data-background-image");
+                    t && (e.setAttribute("src", t), e.removeAttribute("data-src")), a && (e.setAttribute("srcset", a), e.removeAttribute("data-srcset")), r && (e.style.background = n(e.style.background, r.split(";")), e.removeAttribute("data-background")), o && (e.style.backgroundImage = n(e.style.backgroundImage, o.split(";")), e.removeAttribute("data-background-image"))
+                }
+            }
+
+            function n(e, t) {
+                var n = 0;
+                return e.replaceAll(/url\([^\)]*\)/gi, function() {
+                    return ["url('", t[n++], "')"].join("")
+                })
+            }
+
+            function a(t) {
+                var n;
+                for (n in t) t.hasOwnProperty(n) && t[n].isIntersecting && e(t[n].target)
+            }
+
+            function r(e) {
+                return l(e, g.select_class), o(e) ? (e = d(e), e.dataset.hasOwnProperty("src") && (e.src = e.dataset.src), void(e.dataset.hasOwnProperty("srcset") && (e.srcset = e.dataset.srcset))) : void(u(e, g.observe_class) || (i(e, g.observe_class), f.observe(e)))
+            }
+
+            function o(e) {
+                e = d(e);
+                const t = e.getBoundingClientRect(),
+                    n = window.innerHeight || document.documentElement.clientHeight || document.body.clientHeight;
+                return t.top > 0 && t.top < n
+            }
+
+            function d(e) {
+                return "picture" === e.tagName.toLowerCase() ? e.lastElementChild : e
+            }
+
+            function s(e) {
+                var t, n = e || Array.prototype.slice.call(g.container.getElementsByClassName(g.select_class));
+                for (t in n) n.hasOwnProperty(t) && (u(n[t], g.select_class) ? r(n[t]) : n[t].childNodes && n[t].childNodes.length && s(n[t].childNodes))
+            }
+
+            function c(e, t, n) {
+                n = n || 200, b[e] = b[e] ? b[e] + 1 : 1, setTimeout(function() {
+                    var a = (new Date).getTime(),
+                        r = y[e] || 0;
+                    b[e]--, (0 === b[e] || r + n < a) && (y[e] = a, t())
+                }, n)
+            }
+
+            function i(e, t) {
+                u(e, t) || (e.className ? e.className += " " + t : e.className = t)
+            }
+
+            function l(e, t) {
+                var n = new RegExp(["(^|\\s)", t, "(\\s|$)"].join(""));
+                e.className = e.className.replace(n, " ")
+            }
+
+            function u(e, t) {
+                var n = new RegExp(["(^|\\s)", t, "(\\s|$)"].join(""));
+                return n.test(e.className)
+            }
+            var f, v = "undefined" != typeof IntersectionObserver,
+                g = {
+                    container: window.document,
+                    select_class: "lazyload",
+                    observe_class: "lazyload-observe",
+                    loaded_class: "lazyload-loaded"
+                };
+            f = v ? new IntersectionObserver(a, {
+                root: null,
+                rootMargin: "0px",
+                threshold: [.1]
+            }) : new WPO_Intersection_Observer(e);
+            var b = {},
+                y = {};
+            return {
+                update: s,
+                deferred_call: c
+            }
+        }();
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submit-btn');
+        const formLoader = document.getElementById('form-loader');
+        const formSuccess = document.getElementById('form-success');
+        const queryType = document.getElementById('query_type');
+        const policyGroup = document.getElementById('policy_details_group');
+        const policyField = document.getElementById('policy_details');
+        const nameLabel = document.getElementById('nameLabel');
+        const labelID = document.getElementById('labelID');
+        const complaintCategoryGroup = document.getElementById('complaint_category_group');
+        const complaintCategoryField = document.getElementById('complaint_category');
+
+        // Disable submit initially
+        submitBtn.disabled = true;
+        submitBtn.style.opacity = '0.6';
+        submitBtn.style.cursor = 'not-allowed';
+
+        // Show/hide policy details on change
+        queryType.addEventListener('change', function() {
+            if (queryType.value === 'complaint') {
+                policyGroup.style.display = 'flex';
+                policyField.required = true;
+                nameLabel.textContent = 'Name of Complainant *';
+                complaintCategoryGroup.style.display = 'flex';
+                complaintCategoryField.required = true;
+
+            } else {
+                policyGroup.style.display = 'none';
+                policyField.required = false;
+                nameLabel.textContent = 'Name *';
+                complaintCategoryGroup.style.display = 'none';
+                complaintCategoryField.required = false;
+            }
+            labelID.style.marginTop = '';
+            validateForm();
+        });
+
+        // List of field IDs to check
+        const requiredFields = [
+            'complainant_name',
+            'cnic_passport',
+            'mobile',
+            'email',
+            'city',
+            'product_service',
+            'query_type',
+            'message'
+        ];
+
+        // Add listeners to validate on input/change
+        [...requiredFields, 'policy_details'].forEach(fieldId => {
+            const field = document.getElementById(fieldId);
+            if (field) {
+                field.addEventListener('input', validateForm);
+                field.addEventListener('change', validateForm);
+            }
+        });
+
+        function validateForm() {
+            let allValid = true;
+
+            requiredFields.forEach(fieldId => {
+                const field = document.getElementById(fieldId);
+                if (!field || !field.checkValidity() || field.value.trim() === '') {
+                    allValid = false;
+                }
+            });
+
+            // Check complaint category if visible & required
+            if (complaintCategoryGroup.style.display !== 'none' && complaintCategoryField.required) {
+                if (!complaintCategoryField.checkValidity() || complaintCategoryField.value.trim() === '') {
+                    allValid = false;
+                }
+            }
+
+            // Enable/disable submit
+            submitBtn.disabled = !allValid;
+            submitBtn.style.opacity = allValid ? '1' : '0.6';
+            submitBtn.style.cursor = allValid ? 'pointer' : 'not-allowed';
+        }
+
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            submitBtn.style.display = 'none';
+            formLoader.style.display = 'block';
+
+            try {
+                const formData = new FormData(form);
+                const response = await fetch('/submission', {
+                    method: 'POST',
+                    body: formData
+                });
+                const result = await response.text();
+                console.log("Response text:", result);
+
+                if (response.ok && result.trim() === 'success') {
+                    formSuccess.style.display = 'block';
+                    setTimeout(() => {
+                        formSuccess.style.display = 'none';
+                    }, 10000);
+                    form.reset();
+                    // Hide policy field if form reset (optional)
+                    policyGroup.style.display = 'none';
+                    policyField.required = false;
+                } else {
+                    alert('Failed to send message. Please try again later.');
+                }
+            } catch (error) {
+                console.error('Error submitting form:', error);
+                alert('An unexpected error occurred.');
+            } finally {
+                formLoader.style.display = 'none';
+                submitBtn.style.display = 'block';
+                validateForm(); // re-validate after reset
+            }
+        });
+    });
+  
+</script>
+<script type="text/javascript" src="assets/js/wpo-minify-footer-7e31300f.min.js" id="wpo_min-footer-0-js"></script>
+
+</body>
+
+</html>
